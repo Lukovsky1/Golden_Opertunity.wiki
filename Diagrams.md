@@ -23,13 +23,13 @@
 
 
 
-# **Use Case Diagram:**
+# **Use Case Diagram**
 
 <img width="1885" height="1841" alt="DiagramPNG" src="https://github.com/user-attachments/assets/7ddb1d72-8885-4d6b-b8ce-2628bd192f40" />
 
 
 
-# **Design Class Diagram:**
+# **Design Class Diagram**
 
 <img width="1587" height="767" alt="DCD" src="https://github.com/user-attachments/assets/ce275750-0d01-472e-821d-71128838b7fe" />
 
