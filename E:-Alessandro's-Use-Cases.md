@@ -1,5 +1,5 @@
 # **Guest Browses for Items in the Shop**
-## Use Case 18:
+## Use Case 18
 **Scope:** Website
 
 **Level:** User-goal
@@ -50,7 +50,7 @@ Prices and availability should reflect real-time inventory data
 
 
 # **Guest Add Items to Cart**
-## Use Case 7:
+## Use Case 7
 **Scope:** Website
 
 **Level:** User-goal
@@ -113,7 +113,7 @@ The reservation must be valid.
 
 
 # **Valid Store Purchase**
-## Use Case 6:
+## Use Case 6
 **Scope:** Website
 
 **Level:** User-goal
