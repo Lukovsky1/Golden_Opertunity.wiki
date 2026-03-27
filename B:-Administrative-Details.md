@@ -1,6 +1,6 @@
 # **Hours Worked**
 
-Aubrey Christopher - 30 hrs
+Aubrey Bedford - 30 hrs
 
 Andrei Kuvshinikov - 30 hrs
 
@@ -17,7 +17,7 @@ Lucas Ulibarri - 30 hrs
 
 # **Roles**
 
-Aubrey Christopher - Project Manager
+Aubrey Bedford - Project Manager
 
 Andrei Kuvshinikov - Quality Assurance Engineer
 
@@ -35,50 +35,50 @@ Lucas Ulibarri - Design Engineer 2
 
 # **Use Cases**
 
-Aubrey Christopher: 
+Aubrey Bedford: 
 
-* Clerk Check In
+* [Clerk Check In](https://github.com/Lukovsky1/Golden_Opertunity/wiki/F:-Aubrey's-Use-Cases#clerk-check-in)
 
-* Browsing for a Room
+* [Browsing for a Room](https://github.com/Lukovsky1/Golden_Opertunity/wiki/F:-Aubrey's-Use-Cases#browsing-for-a-room)
 
-* Clerk Creates Reservation
+* [Clerk Creates Reservation](https://github.com/Lukovsky1/Golden_Opertunity/wiki/F:-Aubrey's-Use-Cases#clerk-creates-reservation)
 
 Andrei Kuvshinikov: 
 
-* Guest Cancellation After Two Day Deadline
+* [Guest Cancellation After Two Day Deadline](https://github.com/Lukovsky1/Golden_Opertunity/wiki/I:-Andrei's-Use-Cases#guest-cancellation-after-two-day-deadline)
 
-* Clerk Generate Billing
+* [Clerk Generate Billing](https://github.com/Lukovsky1/Golden_Opertunity/wiki/I:-Andrei's-Use-Cases#clerk-generate-billing)
 
-* Clerk Cancels Reservation
+* [Clerk Cancels Reservation](https://github.com/Lukovsky1/Golden_Opertunity/wiki/I:-Andrei's-Use-Cases#clerk-cancels-reservation)
 
 Alessandro Diaz: 
 
-* Guest Browses for Items in the Shop
+* [Guest Browses for Items in the Shop](https://github.com/Lukovsky1/Golden_Opertunity/wiki/E:-Sandro's-Use-Cases#guest-browses-for-items-in-the-shop)
 
-* Guest Add Items to Cart
+* [Guest Add Items to Cart](https://github.com/Lukovsky1/Golden_Opertunity/wiki/E:-Sandro's-Use-Cases#guest-add-items-to-cart)
 
-* Valid Store Purchase
+* [Valid Store Purchase](https://github.com/Lukovsky1/Golden_Opertunity/wiki/E:-Sandro's-Use-Cases#valid-store-purchase)
 
 Habiba El Yousfi: 
 
-* Clerk Check Out/Make room available
+* [Clerk Check Out/Make room available](https://github.com/Lukovsky1/Golden_Opertunity/wiki/J:-Habiba's-Use-Cases#clerk-check-outmake-room-available)
 
-* Admin User creating a Clerk Account
+* [Admin User creating a Clerk Account](https://github.com/Lukovsky1/Golden_Opertunity/wiki/J:-Habiba's-Use-Cases#admin-user-creating-a-clerk-account)
 
-* Clerk Modifying their Information
+* [Clerk Modifying their Information](https://github.com/Lukovsky1/Golden_Opertunity/wiki/J:-Habiba's-Use-Cases#clerk-modifying-their-information)
 
 Griffin Roe: 
 
-* Book Deluxe Room
+* [Book Deluxe Room](https://github.com/Lukovsky1/Golden_Opertunity/wiki/G:-Griffin's-Use-Cases#book-deluxe-room)
 
-* Clerk Modify Information of Room
+* [Clerk Modify Information of Room](https://github.com/Lukovsky1/Golden_Opertunity/wiki/G:-Griffin's-Use-Cases#clerk-modify-information-of-room)
 
-* Clerk Adds New Room
+* [Clerk Adds New Room](https://github.com/Lukovsky1/Golden_Opertunity/wiki/G:-Griffin's-Use-Cases#clerk-adds-new-room)
 
 Lucas Ulibarri: 
 
-* Admin Changing User Password
+* [Admin Changing User Password](https://github.com/Lukovsky1/Golden_Opertunity/wiki/H:-Lucas'-Use-Cases#admin-changing-user-password)
 
-* Guest Modify Reservation Use Case Before Check-In
+* [Guest Modify Reservation Use Case Before Check-In](https://github.com/Lukovsky1/Golden_Opertunity/wiki/H:-Lucas'-Use-Cases#guest-modify-reservation-use-case-before-check-in)
 
-* User Logging In
+* [User Logging In](https://github.com/Lukovsky1/Golden_Opertunity/wiki/H:-Lucas'-Use-Cases#user-logging-in)
