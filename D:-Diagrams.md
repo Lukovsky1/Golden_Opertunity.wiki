@@ -1,6 +1,6 @@
 # **Domain Model**
 
-<img width="1122" height="541" alt="Domain_Model" src="https://github.com/user-attachments/assets/b8c3d6b1-e9e1-4c83-bf1a-fa15a09b8614" />
+<img width="1325" height="671" alt="image" src="https://github.com/user-attachments/assets/d40bc92a-8854-4849-b360-019492b28f6a" />
 
 
 
@@ -31,5 +31,5 @@
 
 # **Design Class Diagram**
 
-<img width="1587" height="767" alt="DCD" src="https://github.com/user-attachments/assets/ce275750-0d01-472e-821d-71128838b7fe" />
+<img width="1532" height="685" alt="image" src="https://github.com/user-attachments/assets/6f25b9e4-c5c7-4cba-ae27-cdb6cda90307" />
 
