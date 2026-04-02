@@ -82,3 +82,43 @@ Lucas Ulibarri:
 * [Guest Modify Reservation Use Case Before Check-In](https://github.com/Lukovsky1/Golden_Opertunity/wiki/H:-Lucas'-Use-Cases#guest-modify-reservation-use-case-before-check-in)
 
 * [User Logging In](https://github.com/Lukovsky1/Golden_Opertunity/wiki/H:-Lucas'-Use-Cases#user-logging-in)
+
+
+
+
+
+# **Change Log**
+## Iteration 1 -> Iteration 2
+### Diagrams
+* Added more detail to the Design Class Diagram and added more classes created during the implementation phase
+
+* Edited and removed some classes (i.e. Bed) in favor of easier future implementation
+
+* Added more abstractions to the DCD
+
+* Edited the Domain model for improved organization
+
+### Implementation
+* Creation of Wiki on GitHub alongside replicating some primary documentation and important information onto the site
+
+* Added Log In Page, Hotel Booking Page, Hotel Home Page, and the Room Details Page. 
+
+* Added SearchController functionality for reserving a room
+
+* Added Room functionality to check its own availability
+
+* Edited User to be an abstract class rather than an interface
+
+* Implemented Criteria class for the SearchRoom use case
+
+* Added new pictures for the different room types and the lobby
+
+* Created a preliminary logo picture
+
+* Added functionality for user logging in and tracking different user sessions
+
+* Added capability to track different date ranges
+
+* Preliminary implementation of a loader object which will be further abstracted to allow for loading of different data types.
+
+* Created preliminary implementation for creating and deleting reservation objects. Will edit to allow reading and writing from database in future sprints
