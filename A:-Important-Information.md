@@ -12,3 +12,5 @@ We desire to create a website reminiscent of those like the Mariott-Bonvoy and t
 Iteration 2 PDF File: [TGO_Iteration_2_Deliverable11.pdf](https://github.com/user-attachments/files/26451045/TGO_Iteration_2_Deliverable11.pdf)
 
 Iteration 2 Demo: https://drive.google.com/drive/folders/1eupROeOKOXOCaSOVmaM27FA2wjD9bXAP
+
+Extra Credit AI Conversation: [AI Conversation PDF Link](https://drive.google.com/file/d/1vPXcYZmr5vsoxOCKwp3uptyyJWcEloSD/view?usp=drive_link)
