@@ -229,3 +229,8 @@ The system can generate a bill for an early checkout.
 1. The system sends a bill 80% of the single-nights stay to the corresponding recipient
 
 1. The rest follows the sequence of events in the main success scenario.
+
+## Andrei's Use Cases Video
+Note: Due to the size of the video I was unable to attach the video to github; however this link contains the video.
+
+Use Cases Video: https://drive.google.com/file/d/1YqKHrPVffq75gbXkIpaCkCsWHDP1ZlvK/view?usp=sharing
