@@ -11,3 +11,6 @@ Use Cases Video: https://drive.google.com/file/d/1YqKHrPVffq75gbXkIpaCkCsWHDP1Zl
 
 ## Lucas' Use Cases Video
 https://github.com/user-attachments/assets/831dbb73-f2a0-40b5-b75b-6869549363ab
+
+## Griffin's Use Cases Video
+https://drive.google.com/file/d/1doJgQgrcSdy6_fKptxAiYfEbBQm4XpLH/view?usp=sharing
