@@ -74,26 +74,6 @@ Users should be able to save their billing information for future reservations.
 
 # **Clerk Modify Information of Room**
 ## Use Case
-**Scope:** Website
-
-**Level:** User Goal
-
-**Primary Actor:** Clerk
-
-**Stakeholders and Interests:**
-
-- Clerk: Interested in keeping up-to-date information on rooms.
-
-- Guest: Interested in accurate information about rooms on the website.
-
-**Preconditions:**
-
-The Clerk must be able to log in to the website. The room they want to modify must be in the system.
-
-**Success Guarantee/Postconditions:**
-
-Room information must be updated in the database and reflected on the website so customers can see the modified room information. Room object is modified. No room object is added or deleted.
-
 **Main Success Scenario:**
 
 1. Clerk logs into the system and finds a room they want to modify.
@@ -125,42 +105,4 @@ No room can have the same room number as another room.
 
 # **Clerk Adds New Room**
 ## Use Case
-**Scope:** Website
-
-**Level:** User Goal
-
-**Primary Actor:** Clerk
-
-**Stakeholders and Interests:**
-
-- Clerk: Interested in adding a new room to the database so rooms available are reflected accurately.
-
-- Guest: Want to view all available rooms, including new rooms.
-
-**Preconditions:**
-
-The Clerk must be able to log into the website. A new room must be available in real life to reflect an addition in the database.
-
-**Success Guarantee/Postconditions:**
-
-New room has been added to database. No existing room object is modified or deleted. Customers can see new room browsing on the website.
-
-**Main Success Scenario:**
-
-1. Clerk logs into the system.
-
-1. Clerk drafts a new room object with required details.
-
-1. Clerk saves his draft and submit it to the system, where it is saved and logged.
-
-1. Any guests viewing this room after the changes will see the new room.
-
-**Extensions:**
-
-2a. Clerk enters unique details that are the same as another room
-
-1. The system will not allow the draft to be submitted until information is unique to that room.
-
-**Special Requirements:**
-
-Room must exist in the hotel for the Clerk to add it to the system.
+A clerk wishes to add a new room to the system. The clerk logs into the system and drafts a new room object with required details. The room must have a unique room number and must exist within the hotel. The clerk saves his draft and submits it to the system, where it is saved and logged. Any guests browsing for rooms in the system should now see the new room.
