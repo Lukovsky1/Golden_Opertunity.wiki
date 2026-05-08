@@ -1,6 +1,6 @@
 # **Domain Model**
 
-<img width="1325" height="671" alt="image" src="https://github.com/user-attachments/assets/d40bc92a-8854-4849-b360-019492b28f6a" />
+<img width="649" height="345" alt="image" src="https://github.com/user-attachments/assets/ac3c3c33-0b13-454b-8bda-715cff705d58" />
 
 
 
