@@ -261,17 +261,13 @@ The payment is successfully processed and an order is created. Store staff are n
 
 **Extensions:**
 
-4a. The guest enters invalid billing information:
+4a. The guest enters invalid payment details :
 
-- The system notifies the guest that the information is invalid and requests them to try again
+- The system notifies the guest that the details are invalid and requests them to try again
 
-6b. Payment processing fails:
+- 6b. Payment processing fails:
 
-- The system notifies the guest that payment failed and requests another method.
-
-**Special Requirements:**
-
-Payment processing must be secure.
+The system notifies the guest that payment failed and requests another method.
 
 ---
 
@@ -310,7 +306,7 @@ Payment processing must be secure.
 
 * Store staff notification is sent.
 
-1. Otherwise:
+2. Otherwise:
 
 * No Order is completed.
 
