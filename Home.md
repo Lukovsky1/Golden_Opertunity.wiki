@@ -1,7 +1,7 @@
 
 Welcome to the Golden_Opertunity wiki!
 
-TGO_FinalDeliverable.pdf(https://github.com)
+[TGO_FinalDeliverable.pdf](https://github.com/user-attachments/files/27580607/TGO_FinalDeliverable.pdf)
 
 ## Aubrey's Use Cases Video
 https://github.com/user-attachments/assets/c5f87b7a-8f83-4a3f-a748-ee1d16917636
